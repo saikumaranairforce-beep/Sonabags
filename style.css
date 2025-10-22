@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+const products = [
+  {
+    name: "Paper Carry Bags",
+    blurb: "Eco‑friendly kraft and white paper bags with custom logo prints.",
+    price: "From ₹12",
+  },
+  {
+    name: "Jute Favor Pouches",
+    blurb: "Reusable drawstring pouches for gifting, weddings & return favors.",
+    price: "From ₹25",
+  },
+  {
+    name: "Non‑Woven Gift Bags",
+    blurb: "Durable, colorful totes ideal for retail and events.",
+    price: "From ₹18",
+  },
+];
+
+// added from 
+
+.gradient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  background: linear-gradient(to bottom right, #fbcfe8, #ddd6fe, #a5f3fc);
+}
+
+.backdrop-blur-custom {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hover-lift {
+  transition: transform 0.2s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+.hover-lift-small {
+  transition: transform 0.2s ease;
+}
+
+.hover-lift-small:hover {
+  transform: translateY(0.125rem);
+}
+
+@media (max-width: 768px) {
+  .mobile-menu {
+    display: none;
+  }
+  .mobile-menu.active {
+    display: block;
+  }
+}
